@@ -4,3 +4,16 @@ _Note - These deployment steps are high level and assume a proficient level of k
 
 `Install-Module PnP.PowerShell`
 
+1. Download the latest release.
+2. Add the supporting columns to the 'Site Pages' library directly OR using a Content Type:
+
+Internal name: TimeToRead
+
+Display name: Time To Read
+
+Type: Single line of text
+
+
+
+Internal Name: TimeToReadLastVersionNo
+
