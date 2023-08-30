@@ -20,6 +20,18 @@ NO premium connectors are used in the flow.
 
 Each SPO site you wish to use this on will need its own flow as each site will have it's own pages library. 
 
+At a high level, the flow does the following:
+
+- Gets versions of the page using the SharePoint REST API.
+- Gets the current major version.
+- Checks if there is a new major version (only process time to read for new major versions).
+- Retrieves the page content using the SharePoint REST API.
+- Converts the page content (returned as HTML) to plain text.
+- Splits the content by words and creates an array.
+- Calculates the length of the array (number of words).
+- Calculates the reading time based on an assumption that the average adult reads around 200 words a minute. This number is stored in a variable and can be changed. There is the potential to integrate with a 3rd party REST API/service here if you want to produce a more accurate estimate.
+- Updates the value of the 'Time to Read' column with the output of the reading time calculation and 'Time To Read Last Version No' with the latest major version number. 
+
 # Supporting columns
 
 ![Time to read columns](https://github.com/alexc-MSFT/spo-timetoread/assets/12395485/d164d4bc-6a09-4ea4-bbb6-f8981fc0eea9)
