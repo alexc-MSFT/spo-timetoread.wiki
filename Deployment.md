@@ -14,6 +14,12 @@ Display name: Time To Read
 Type: Single line of text
 
 
+***
 
-Internal Name: TimeToReadLastVersionNo
+
+Internal name: TimeToReadLastVersionNo
+
+Display name: Time To Read Last Version No
+
+Type: Single line of text
 
