@@ -23,3 +23,17 @@ Display name: Time To Read Last Version No
 
 Type: Single line of text
 
+
+***
+
+3. Create a new page to use as a template OR edit an existing page template.
+4. Add a 'Page Properties' Web Part to the page and configure it to show the 'Time to Read' property. Customize the title of the Web Part accordingly e.g. 'Time to read'.
+
+![Page properties web part](https://github.com/alexc-MSFT/spo-timetoread/assets/12395485/a58dd181-4166-4e15-903b-a6ec72b002b8)
+
+5. Save the page as a template/update your existing template.
+6. Import the flow into your Power Automate environment and connect the data connections.
+7. Open the flow in edit mode (there are a few variables/actions to update).
+
+
+
