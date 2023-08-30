@@ -4,7 +4,7 @@ _Note - These deployment steps are high level and assume a proficient level of k
 
 `Install-Module PnP.PowerShell`
 
-1. Download the latest release.
+1. Download the [latest release](https://github.com/alexc-msft/spo-timetoread/releases/tag/Latest).
 2. Add the supporting columns to the 'Site Pages' library directly OR using a Content Type:
 
 
